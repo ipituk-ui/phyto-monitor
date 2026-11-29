@@ -1,0 +1,163 @@
+{
+ "sources": {
+  "eping-morocco": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "уведомлений получено: 50",
+   "fails": 0
+  },
+  "eping-kazakhstan": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "уведомлений получено: 50",
+   "fails": 0
+  },
+  "fsvps-iran-grain": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 17 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "fsvps-iran-news": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "ссылок на новости: 100 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "fsvps-morocco-grain": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 6 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "fsvps-morocco-certs": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 0 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "fsvps-morocco-news": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "ссылок на новости: 87 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "fsvps-kazakhstan-export": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 64 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "kz-inspection-news": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "ссылок на новости: 10 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "kz-moa-trade-docs": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "ссылок на новости: 3 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "eaeu-temporary": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 1 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "eaeu-acts": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 13 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "eaeu-ekft-file": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "размер файла: 924098 байт",
+   "fails": 0
+  },
+  "eaeu-list-file": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": false,
+   "error": "HTTP 404",
+   "fails": 1
+  },
+  "ippc-iran-rules": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 11 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "ippc-iran-pests": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 4 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "ippc-morocco-rules": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 3 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "ippc-morocco-pests": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 3 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "ippc-kazakhstan-rules": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 0 (первая проверка — запомнены)",
+   "fails": 0
+  },
+  "ippc-kazakhstan-pests": {
+   "last_try": "2026-11-29T19:06:23Z",
+   "ok": true,
+   "last_ok": "2026-11-29T19:06:23Z",
+   "error": null,
+   "note": "документов на странице: 0 (первая проверка — запомнены)",
+   "fails": 0
+  }
+ },
+ "last_run": "2026-11-29T19:06:23Z"
+}
