@@ -1,0 +1,275 @@
+{
+ "comment": "Источники, которые сборщик проверяет при каждом запуске. type: eping — уведомления ВТО; page — страница с документами (mode: documents) или с новостями (mode: news); file — отдельный файл. markets — к каким рынкам относится источник. link_pattern — какие ссылки на странице считать документами. keywords — если заданы, учитываются только документы и новости с этими словами. Чтобы временно отключить источник, добавьте \"enabled\": false.",
+ "sources": [
+  {
+   "id": "eping-morocco",
+   "type": "eping",
+   "name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "country": "C504",
+   "markets": [
+    "MA"
+   ],
+   "view_url": "https://eping.wto.org/en/Search"
+  },
+  {
+   "id": "eping-kazakhstan",
+   "type": "eping",
+   "name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "country": "C398",
+   "markets": [
+    "KZ"
+   ],
+   "view_url": "https://eping.wto.org/en/Search"
+  },
+  {
+   "id": "fsvps-iran-grain",
+   "type": "page",
+   "mode": "documents",
+   "name": "Россельхознадзор: Иран. Экспорт зерна",
+   "url": "https://fsvps.gov.ru/importexport/iran/iran-jeksport-zerna/",
+   "markets": [
+    "IR"
+   ],
+   "link_pattern": "/(files|wp-content/uploads|fsvps-docs|sites/default/files)/"
+  },
+  {
+   "id": "fsvps-iran-news",
+   "type": "page",
+   "mode": "news",
+   "name": "Россельхознадзор: новости по Ирану",
+   "url": "https://fsvps.gov.ru/tags/iran/",
+   "markets": [
+    "IR"
+   ],
+   "link_pattern": "fsvps\\.gov\\.ru/news/",
+   "keywords": [
+    "зерн",
+    "пшениц",
+    "ячмен",
+    "кукуруз",
+    "корм",
+    "фитосанитар",
+    "карантин",
+    "требован",
+    "огранич",
+    "обеззараж"
+   ]
+  },
+  {
+   "id": "fsvps-morocco-grain",
+   "type": "page",
+   "mode": "documents",
+   "name": "Россельхознадзор: Марокко. Экспорт зерна",
+   "url": "https://fsvps.gov.ru/importexport/marokko/marokko-jeksport-zerna/",
+   "markets": [
+    "MA"
+   ],
+   "link_pattern": "/(files|wp-content/uploads|fsvps-docs|sites/default/files)/"
+  },
+  {
+   "id": "fsvps-morocco-certs",
+   "type": "page",
+   "mode": "documents",
+   "name": "Россельхознадзор: сертификаты для экспорта в Марокко",
+   "url": "https://navigator.fsvps.gov.ru/trafficking/country/direction?countryId=143&directionId=3",
+   "markets": [
+    "MA"
+   ],
+   "link_pattern": "\\.(pdf|docx?)(\\?|$)",
+   "keywords": [
+    "корм",
+    "растительн",
+    "зерн",
+    "фитосанитар",
+    "пшениц",
+    "ячмен",
+    "кукуруз",
+    "сырь"
+   ]
+  },
+  {
+   "id": "fsvps-morocco-news",
+   "type": "page",
+   "mode": "news",
+   "name": "Россельхознадзор: новости по Марокко",
+   "url": "https://fsvps.gov.ru/tags/marokko/",
+   "markets": [
+    "MA"
+   ],
+   "link_pattern": "fsvps\\.gov\\.ru/news/",
+   "keywords": [
+    "зерн",
+    "пшениц",
+    "ячмен",
+    "кукуруз",
+    "корм",
+    "фитосанитар",
+    "карантин",
+    "требован",
+    "огранич",
+    "колорир"
+   ]
+  },
+  {
+   "id": "fsvps-kazakhstan-export",
+   "type": "page",
+   "mode": "documents",
+   "name": "Россельхознадзор: Казахстан. Экспорт (ограничения и требования)",
+   "url": "https://fsvps.gov.ru/importexport/kazahstan/export-67/",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "/(files|wp-content/uploads|fsvps-docs|sites/default/files)/"
+  },
+  {
+   "id": "kz-inspection-news",
+   "type": "page",
+   "mode": "news",
+   "name": "Комитет госинспекции в АПК Минсельхоза Казахстана: новости",
+   "url": "https://www.gov.kz/memleket/entities/agroindust/press/news?lang=ru",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "/press/news/details/",
+   "keywords": [
+    "пшениц",
+    "ячмен",
+    "кукуруз",
+    "зерн",
+    "корм",
+    "росси",
+    "запрет",
+    "огранич"
+   ]
+  },
+  {
+   "id": "kz-moa-trade-docs",
+   "type": "page",
+   "mode": "news",
+   "name": "Минсельхоз Казахстана: документы по экспорту и импорту",
+   "url": "https://www.gov.kz/memleket/entities/moa/activities/164?lang=ru",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "/documents/details/",
+   "keywords": [
+    "пшениц",
+    "бидай",
+    "ячмен",
+    "арпа",
+    "кукуруз",
+    "жүгері",
+    "зерн",
+    "астық",
+    "корм",
+    "жем"
+   ]
+  },
+  {
+   "id": "eaeu-temporary",
+   "type": "page",
+   "mode": "documents",
+   "name": "ЕЭК: временные карантинные фитосанитарные меры",
+   "url": "https://eec.eaeunion.org/comission/department/depsanmer/vremennye-sanitarnye-mery/vremennye-karantinnye-fitosanitarnye-mery/",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "(docs\\.eaeunion\\.org|/upload/|\\.pdf)"
+  },
+  {
+   "id": "eaeu-acts",
+   "type": "page",
+   "mode": "documents",
+   "name": "ЕЭК: акты ЕАЭС в сфере карантина растений",
+   "url": "https://eec.eaeunion.org/comission/department/depsanmer/regulation/karantinnye-fitosanitarnye-mery.php",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "(docs\\.eaeunion\\.org|/upload/|\\.pdf)"
+  },
+  {
+   "id": "eaeu-ekft-file",
+   "type": "file",
+   "name": "ЕКФТ ЕАЭС, сводная редакция (PDF)",
+   "url": "https://eec.eaeunion.org/upload/medialibrary/be2/ton9hifq5plsupsttkk8vct5sz8ll47f/EKFT-v-red.-Resh.-_101.pdf",
+   "markets": [
+    "KZ"
+   ]
+  },
+  {
+   "id": "eaeu-list-file",
+   "type": "file",
+   "name": "Перечень подкарантинной продукции ЕАЭС, сводная редакция (PDF)",
+   "url": "https://eec.eaeunion.org/upload/medialibrary/016/lhuaqt1db8n6xy4cy0iva5tr6aur7ffv/Perechen-produktsii_v-red.-Resh.-_102.pdf",
+   "markets": [
+    "KZ"
+   ]
+  },
+  {
+   "id": "ippc-iran-rules",
+   "type": "page",
+   "mode": "documents",
+   "name": "IPPC: Иран — фитосанитарные требования и запреты",
+   "url": "https://www.ippc.int/countries/iran-islamic-republic-of/reportingobligation/4",
+   "markets": [
+    "IR"
+   ],
+   "link_pattern": "(reportingobligation/\\d{4}/|/static/media/)"
+  },
+  {
+   "id": "ippc-iran-pests",
+   "type": "page",
+   "mode": "documents",
+   "name": "IPPC: Иран — регулируемые вредные организмы",
+   "url": "https://www.ippc.int/countries/iran-islamic-republic-of/reportingobligation/3",
+   "markets": [
+    "IR"
+   ],
+   "link_pattern": "(reportingobligation/\\d{4}/|/static/media/)"
+  },
+  {
+   "id": "ippc-morocco-rules",
+   "type": "page",
+   "mode": "documents",
+   "name": "IPPC: Марокко — фитосанитарные требования и запреты",
+   "url": "https://www.ippc.int/countries/morocco/reportingobligation/4",
+   "markets": [
+    "MA"
+   ],
+   "link_pattern": "(reportingobligation/\\d{4}/|/static/media/)"
+  },
+  {
+   "id": "ippc-morocco-pests",
+   "type": "page",
+   "mode": "documents",
+   "name": "IPPC: Марокко — регулируемые вредные организмы",
+   "url": "https://www.ippc.int/countries/morocco/reportingobligation/3",
+   "markets": [
+    "MA"
+   ],
+   "link_pattern": "(reportingobligation/\\d{4}/|/static/media/)"
+  },
+  {
+   "id": "ippc-kazakhstan-rules",
+   "type": "page",
+   "mode": "documents",
+   "name": "IPPC: Казахстан — фитосанитарные требования и запреты",
+   "url": "https://www.ippc.int/countries/kazakhstan/reportingobligation/4",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "(reportingobligation/\\d{4}/|/static/media/)"
+  },
+  {
+   "id": "ippc-kazakhstan-pests",
+   "type": "page",
+   "mode": "documents",
+   "name": "IPPC: Казахстан — регулируемые вредные организмы",
+   "url": "https://www.ippc.int/countries/kazakhstan/reportingobligation/3",
+   "markets": [
+    "KZ"
+   ],
+   "link_pattern": "(reportingobligation/\\d{4}/|/static/media/)"
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+<!-- Блок «Фитосанитарные требования к российскому зерну» для MegaGroup.
+     Вставьте этот код целиком в блок «HTML-код». Данные блок берёт сам и проверяет обновления каждые 5 минут. -->
+<div id="phyto-widget" class="phw"><div class="phw-boot">Загружаю данные…</div></div>
+<style>
+#phyto-widget{--a:#1f6b4a;--a2:#e8f2ec;--t:#1d2a24;--m:#5b6b62;--b:#dde4df;--bg:#fff;--soft:#f5f7f4;
+ color:var(--t);font-family:inherit;font-size:16px;line-height:1.5;max-width:1100px;margin:0 auto;text-align:left}
+#phyto-widget *{box-sizing:border-box}
+#phyto-widget h2,#phyto-widget h3,#phyto-widget h4,#phyto-widget p,#phyto-widget ul,#phyto-widget ol{margin:0;padding:0}
+#phyto-widget ul,#phyto-widget ol{list-style:none}
+#phyto-widget a{color:var(--a);text-decoration:underline;text-underline-offset:2px}
+#phyto-widget a:hover{text-decoration-thickness:2px}
+#phyto-widget button{font:inherit;color:inherit;background:none;border:0;margin:0;padding:0;cursor:pointer;line-height:inherit}
+#phyto-widget .phw-boot{padding:24px;color:var(--m)}
+#phyto-widget .phw-head{padding:4px 0 14px;border-bottom:2px solid var(--a)}
+#phyto-widget .phw-title{font-size:26px;line-height:1.25;font-weight:700}
+#phyto-widget .phw-sub{color:var(--m);margin-top:4px}
+#phyto-widget .phw-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:14px;color:var(--m)}
+#phyto-widget .phw-meta b{color:var(--t);font-weight:600}
+#phyto-widget .phw-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2f9e62;margin-right:6px;vertical-align:1px}
+#phyto-widget .phw-dot.off{background:#c98a00}
+#phyto-widget .phw-note{margin-top:10px;font-size:14px;background:#fff3d6;color:#6d4a00;border-radius:8px;padding:8px 12px}
+#phyto-widget .phw-sec{margin-top:26px}
+#phyto-widget .phw-h{font-size:20px;font-weight:700;margin-bottom:10px}
+#phyto-widget .phw-hl li{position:relative;padding:10px 12px 10px 16px;border-left:4px solid var(--a);background:var(--soft);border-radius:0 8px 8px 0;margin-bottom:8px}
+#phyto-widget .phw-hl li.k-trade{border-left-color:#b23b3b}
+#phyto-widget .phw-hl li.k-vet{border-left-color:#2b67b1}
+#phyto-widget .phw-hl li.k-planned{border-left-color:#c98a00}
+#phyto-widget .phw-links{font-size:14px;margin-top:4px}
+#phyto-widget .phw-links a{margin-right:12px;display:inline-block}
+#phyto-widget .phw-pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+#phyto-widget .phw-btn{border:1px solid var(--b);background:var(--bg);border-radius:999px;padding:7px 14px;font-size:15px;white-space:nowrap}
+#phyto-widget .phw-btn:hover{border-color:var(--a)}
+#phyto-widget .phw-btn[aria-pressed="true"]{background:var(--a);border-color:var(--a);color:#fff}
+#phyto-widget .phw-btn .s{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
+#phyto-widget .s-open{background:#2f9e62}#phyto-widget .s-partial{background:#e0a100}
+#phyto-widget .s-restricted{background:#c63d3d}#phyto-widget .s-unclear{background:#9aa5a0}
+#phyto-widget .phw-btn[aria-pressed="true"] .s{box-shadow:0 0 0 2px #fff}
+#phyto-widget .phw-card{border:1px solid var(--b);border-radius:12px;padding:18px 20px;background:var(--bg);margin-top:6px}
+#phyto-widget .phw-card-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+#phyto-widget .phw-route{font-size:20px;font-weight:700}
+#phyto-widget .phw-status{font-size:14px;font-weight:600;border-radius:999px;padding:3px 12px}
+#phyto-widget .st-open{background:#e3f3ea;color:#17663f}#phyto-widget .st-partial{background:#fff1cf;color:#7a5000}
+#phyto-widget .st-restricted{background:#fbe4e2;color:#962b2b}#phyto-widget .st-unclear{background:#eceeed;color:#4f5a55}
+#phyto-widget .phw-checked{font-size:14px;color:var(--m);margin-top:6px}
+#phyto-widget .phw-sub-h{font-size:17px;font-weight:700;margin:18px 0 8px}
+#phyto-widget .phw-items li{padding:9px 0;border-top:1px solid var(--b)}
+#phyto-widget .phw-items li:first-child{border-top:0;padding-top:2px}
+#phyto-widget .phw-kind{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.02em;border-radius:6px;padding:1px 8px;margin-right:8px;vertical-align:1px;white-space:nowrap;background:#eceeed;color:#4f5a55}
+#phyto-widget .phw-kind.k-phyto,#phyto-widget .phw-kind.k-adopted{background:#e3f3ea;color:#17663f}
+#phyto-widget .phw-kind.k-vet,#phyto-widget .phw-kind.k-news,#phyto-widget .phw-kind.k-new_document{background:#e5eefa;color:#1f4f8c}
+#phyto-widget .phw-kind.k-trade,#phyto-widget .phw-kind.k-emergency,#phyto-widget .phw-kind.k-document_removed{background:#fbe4e2;color:#962b2b}
+#phyto-widget .phw-kind.k-document_changed,#phyto-widget .phw-kind.k-amendment,#phyto-widget .phw-kind.k-changed{background:#fff1cf;color:#7a5000}
+#phyto-widget .phw-kind.k-quality{background:#efe8fa;color:#5b3592}
+#phyto-widget .phw-kind.k-planned{background:#fff1cf;color:#7a5000}
+#phyto-widget .phw-kind.k-other{background:#eceeed;color:#4f5a55}
+#phyto-widget .phw-kind.k-pending{background:#fff1cf;color:#7a5000}
+#phyto-widget .phw-kind.k-ok{background:#e3f3ea;color:#17663f}
+#phyto-widget .phw-docs li{padding:8px 0;border-top:1px solid var(--b)}
+#phyto-widget .phw-docs li:first-child{border-top:0}
+#phyto-widget .phw-doc-meta{font-size:13px;color:var(--m)}
+#phyto-widget .phw-flag{font-size:12px;font-weight:700;color:#962b2b;margin-left:6px}
+#phyto-widget .phw-flag.new{color:#7a5000}
+#phyto-widget .phw-empty{color:var(--m);font-size:15px}
+#phyto-widget .phw-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+#phyto-widget .phw-tools .gap{flex:1}
+#phyto-widget .phw-feed li{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--b)}
+#phyto-widget .phw-feed li:first-child{border-top:0}
+#phyto-widget .phw-date{font-weight:600;font-size:15px}
+#phyto-widget .phw-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+#phyto-widget .phw-tag{font-size:12px;border:1px solid var(--b);border-radius:6px;padding:0 7px;color:var(--m);background:var(--bg)}
+#phyto-widget .phw-ev-title{font-weight:600}
+#phyto-widget .phw-ev-sum{font-size:15px;color:#33433b;margin-top:2px}
+#phyto-widget .phw-ev-foot{font-size:13px;color:var(--m);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+#phyto-widget .phw-diffbtn{color:var(--a);font-weight:600;border-bottom:1px dashed var(--a)}
+#phyto-widget .phw-diff{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+#phyto-widget .phw-diff div{border-radius:8px;padding:8px 10px;font-size:14px}
+#phyto-widget .phw-diff .was{background:#fbecea}#phyto-widget .phw-diff .now{background:#e6f4ec}
+#phyto-widget .phw-diff b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+#phyto-widget .phw-diff p{margin:2px 0}
+#phyto-widget details{border:1px solid var(--b);border-radius:12px;padding:12px 16px;background:var(--bg)}
+#phyto-widget details+details{margin-top:10px}
+#phyto-widget summary{cursor:pointer;font-weight:700;font-size:17px}
+#phyto-widget .phw-src li{padding:8px 0;border-top:1px solid var(--b);font-size:14px}
+#phyto-widget .phw-src li:first-child{border-top:0}
+#phyto-widget .phw-src .bad{color:#962b2b}
+#phyto-widget .phw-help{margin-top:10px}
+#phyto-widget .phw-help p{margin:0 0 3px}
+#phyto-widget .phw-help .n{font-weight:700;margin-top:14px}
+#phyto-widget .phw-help u{text-underline-offset:3px}
+@media (max-width:640px){
+ #phyto-widget .phw-title{font-size:22px}
+ #phyto-widget .phw-card{padding:14px}
+ #phyto-widget .phw-feed li{grid-template-columns:1fr;gap:2px}
+ #phyto-widget .phw-diff{grid-template-columns:1fr}
+}
+</style>
+<script>
+(function () {
+  "use strict";
+  var DATA_URL = "__DATA_URL__";
+  var REFRESH_MINUTES = 5;
+  var FALLBACK = __FALLBACK_JSON__;
+
+  var root = document.getElementById("phyto-widget");
+  if (!root) return;
+  var S = {data: null, offline: false, loadedAt: null, market: null, product: null,
+           period: "all", scope: "all", open: {}};
+
+  try {
+    var saved = JSON.parse(window.localStorage.getItem("phyto-widget-pick") || "{}");
+    S.market = saved.m || null; S.product = saved.p || null;
+  } catch (e) {}
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c];
+    });
+  }
+  function url(u) { return /^https?:\/\//i.test(u || "") ? esc(u) : ""; }
+  function link(u, text) {
+    var h = url(u);
+    return h ? '<a href="' + h + '" target="_blank" rel="noopener">' + esc(text) + '</a>' : esc(text);
+  }
+  function fmtDate(s) {
+    if (!s) return "";
+    var m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (m) return m[3] + "." + m[2] + "." + m[1];
+    m = String(s).match(/^(\d{4})-(\d{2})$/);
+    if (m) return m[2] + "." + m[1];
+    if (/T\d/.test(s)) return fmtTime(s, true);
+    return esc(s);
+  }
+  function fmtTime(iso, dateOnly) {
+    var d = new Date(iso);
+    if (isNaN(d)) return "";
+    var o = {timeZone: "Europe/Moscow", day: "2-digit", month: "2-digit", year: "numeric"};
+    if (!dateOnly) { o.hour = "2-digit"; o.minute = "2-digit"; }
+    try { return d.toLocaleString("ru-RU", o).replace(",", "") + (dateOnly ? "" : " МСК"); }
+    catch (e) { return d.toISOString().slice(0, 16).replace("T", " ") + " UTC"; }
+  }
+  function ago(iso) {
+    var d = new Date(iso); if (isNaN(d)) return "";
+    var min = Math.round((Date.now() - d.getTime()) / 60000);
+    if (min < 1) return "только что";
+    if (min < 60) return min + " мин назад";
+    var h = Math.round(min / 60); if (h < 24) return h + " ч назад";
+    return Math.round(h / 24) + " дн назад";
+  }
+  function byId(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
+  function name(list, id) { var x = byId(list, id); return x ? x.name : id; }
+  function doc(x) {
+    if (typeof x === "string") return (S.data.documents || {})[x] || null;
+    return x || null;
+  }
+  function trunc(s, n) { s = String(s || ""); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s; }
+  function docLinks(list) {
+    var docs = (list || []).map(doc).filter(function (d) { return d && d.url; });
+    if (!docs.length) return "";
+    return '<div class="phw-links">' + docs.map(function (d) {
+      return link(d.url, trunc(d.title || "Документ", 90) + " ↗");
+    }).join("") + "</div>";
+  }
+  function kindChip(kind, label) {
+    return label ? '<span class="phw-kind k-' + esc(kind) + '">' + esc(label) + "</span>" : "";
+  }
+  function dirOf(m, p) {
+    var ds = S.data.directions;
+    for (var i = 0; i < ds.length; i++) if (ds[i].market === m && ds[i].product === p) return ds[i];
+    return null;
+  }
+  function evDate(c) { return c.published || (c.detected_at || "").slice(0, 10); }
+
+  // ------------------------------------------------------------------ части блока
+  function head(d) {
+    var srcs = d.sources || [];
+    var ok = srcs.filter(function (s) { return s.ok; }).length;
+    var tried = srcs.filter(function (s) { return s.last_try; }).length;
+    var h = '<div class="phw-head"><h2 class="phw-title">' + esc(d.title || "Фитосанитарные требования") + "</h2>";
+    h += '<p class="phw-sub">Экспорт из России: ' + esc(d.markets.map(function (m) { return m.name; }).join(", ")) +
+         " — " + esc(d.products.map(function (p) { return p.name.toLowerCase(); }).join(", ")) + "</p>";
+    h += '<div class="phw-meta">';
+    if (d.last_run) {
+      h += '<span><span class="phw-dot' + (ok < tried ? " off" : "") + '"></span>Источники проверены: <b>' +
+           fmtTime(d.last_run) + "</b> (" + ago(d.last_run) + ")</span>";
+      h += "<span>Доступно источников: <b>" + ok + " из " + srcs.length + "</b></span>";
+    }
+    h += "<span>Сводка подтверждена аналитиком: <b>" + fmtDate(d.baseline_updated) + "</b></span></div>";
+    if (S.offline) {
+      h += '<div class="phw-note">Свежие данные сейчас не загрузились — показана сохранённая версия от ' +
+           fmtTime(d.generated_at) + ". Блок повторит попытку автоматически.</div>";
+    }
+    return h + "</div>";
+  }
+
+  function highlights(d) {
+    if (!d.highlights || !d.highlights.length) return "";
+    var h = '<section class="phw-sec"><h3 class="phw-h">Главное сейчас</h3><ul class="phw-hl">';
+    d.highlights.forEach(function (x) {
+      h += '<li class="k-' + esc(x.kind) + '">' + esc(x.text) + docLinks(x.docs) + "</li>";
+    });
+    return h + "</ul></section>";
+  }
+
+  function picker(d) {
+    var h = '<section class="phw-sec"><h3 class="phw-h">Что действует для поставки</h3>';
+    h += '<div class="phw-pick" role="group" aria-label="Рынок">';
+    d.markets.forEach(function (m) {
+      var worst = worstStatus(m.id);
+      h += '<button class="phw-btn" data-act="market" data-v="' + esc(m.id) + '" aria-pressed="' + (S.market === m.id) +
+           '"><span class="s s-' + worst + '"></span>' + esc(m.name) + "</button>";
+    });
+    h += '</div><div class="phw-pick" role="group" aria-label="Продукт">';
+    d.products.forEach(function (p) {
+      var dd = dirOf(S.market, p.id);
+      h += '<button class="phw-btn" data-act="product" data-v="' + esc(p.id) + '" aria-pressed="' + (S.product === p.id) +
+           '"><span class="s s-' + esc(dd ? dd.status : "unclear") + '"></span>' + esc(p.name) + "</button>";
+    });
+    return h + "</div>" + card(d) + "</section>";
+  }
+
+  function worstStatus(m) {
+    var order = ["restricted", "partial", "unclear", "open"], best = 3;
+    S.data.directions.forEach(function (x) {
+      if (x.market === m) { var i = order.indexOf(x.status); if (i >= 0 && i < best) best = i; }
+    });
+    return order[best];
+  }
+
+  function card(d) {
+    var dir = dirOf(S.market, S.product);
+    if (!dir) return '<div class="phw-card"><p class="phw-empty">Для этого направления данных пока нет. Требования уточняются.</p></div>';
+    var changes = d.changes || [];
+    var h = '<div class="phw-card"><div class="phw-card-top"><div class="phw-route">' + esc(d.origin || "Россия") + " → " +
+            esc(name(d.markets, dir.market)) + " · " + esc(name(d.products, dir.product)) + '</div><span class="phw-status st-' +
+            esc(dir.status) + '">' + esc(dir.status_label) + "</span></div>";
+    var srcs = (d.sources || []).filter(function (s) { return dir.sources.indexOf(s.id) >= 0; });
+    var bad = srcs.filter(function (s) { return s.ok === false; });
+    if (dir.checked_at) {
+      h += '<div class="phw-checked">Источники по направлению проверены: ' + fmtTime(dir.checked_at) +
+           (bad.length ? " · временно недоступно: " + bad.length + " из " + srcs.length : " · все " + srcs.length + " доступны") + "</div>";
+    }
+    h += '<h4 class="phw-sub-h">Что действует</h4><ul class="phw-items">';
+    dir.summary.forEach(function (s) { h += "<li>" + kindChip(s.kind, s.kind_label) + esc(s.text) + docLinks(s.docs) + "</li>"; });
+    h += "</ul>";
+    if (dir.upcoming && dir.upcoming.length) {
+      h += '<h4 class="phw-sub-h">Планируемые изменения</h4><ul class="phw-items">';
+      dir.upcoming.forEach(function (u) {
+        h += "<li>" + kindChip("planned", u.auto ? "Найдено автоматически, на проверке" : "Проект") +
+             (u.date ? "<b>" + fmtDate(u.date) + ".</b> " : "") + esc(u.text) + docLinks(u.links || u.docs) + "</li>";
+      });
+      h += "</ul>";
+    }
+    var pend = (dir.pending || []).map(function (id) { return byId(changes, id); }).filter(Boolean);
+    if (pend.length) {
+      h += '<h4 class="phw-sub-h">Новое — на проверке у аналитика</h4><ul class="phw-items">';
+      pend.slice(0, 8).forEach(function (c) {
+        h += "<li>" + kindChip("pending", c.kind_label || "Новое") + "<b>" + fmtDate(evDate(c)) + ".</b> " + esc(c.title) +
+             (c.summary ? '<div class="phw-ev-sum">' + esc(trunc(c.summary, 260)) + "</div>" : "") +
+             (c.url ? '<div class="phw-links">' + link(c.url, "Открыть ↗") + "</div>" : "") + "</li>";
+      });
+      h += "</ul>";
+    }
+    var list = dir.documents.map(function (e) { var x = doc(e.id); return x ? {d: x, e: e} : null; }).filter(Boolean);
+    h += '<h4 class="phw-sub-h">Все документы (' + list.length + ")</h4><ol class=\"phw-docs\">";
+    list.forEach(function (it) {
+      var x = it.d, e = it.e;
+      var meta = [x.issuer, x.date ? fmtDate(x.date) : ""].filter(Boolean).join(" · ");
+      h += "<li>" + link(x.url, x.title) + (x.auto ? '<span class="phw-flag new">новый, на проверке</span>' : "") +
+           (e.changed ? '<span class="phw-flag">изменён</span>' : "") + (e.removed ? '<span class="phw-flag">убран со страницы</span>' : "") +
+           (meta ? '<div class="phw-doc-meta">' + esc(meta) + "</div>" : "") + "</li>";
+    });
+    return h + "</ol></div>";
+  }
+
+  function feed(d) {
+    var now = Date.now(), days = {"7": 7, "30": 30}[S.period];
+    var list = (d.changes || []).filter(function (c) {
+      if (S.scope === "dir" && !(c.markets.indexOf(S.market) >= 0 && c.products.indexOf(S.product) >= 0)) return false;
+      if (!days) return true;
+      var t = new Date(evDate(c)).getTime();
+      return !isNaN(t) && now - t <= days * 864e5;
+    });
+    var h = '<section class="phw-sec"><h3 class="phw-h">Что изменилось</h3><div class="phw-tools">';
+    [["7", "7 дней"], ["30", "30 дней"], ["all", "Все"]].forEach(function (p) {
+      h += '<button class="phw-btn" data-act="period" data-v="' + p[0] + '" aria-pressed="' + (S.period === p[0]) + '">' + p[1] + "</button>";
+    });
+    h += '<span class="gap"></span>';
+    [["all", "Все направления"], ["dir", "Только выбранное"]].forEach(function (p) {
+      h += '<button class="phw-btn" data-act="scope" data-v="' + p[0] + '" aria-pressed="' + (S.scope === p[0]) + '">' + p[1] + "</button>";
+    });
+    h += "</div>";
+    if (!list.length) return h + '<p class="phw-empty">За выбранный период изменений нет.</p></section>';
+    h += '<ul class="phw-feed">';
+    list.slice(0, 60).forEach(function (c) {
+      var tags = c.markets.map(function (m) { return '<span class="phw-tag">' + esc(name(d.markets, m)) + "</span>"; }).join("");
+      var prods = d.products.filter(function (p) { return c.products.indexOf(p.id) >= 0; }).map(function (p) { return p.name; });
+      tags += '<span class="phw-tag">' + esc(prods.join(", ")) + "</span>";
+      tags += kindChip(c.review === "pending" ? "pending" : "ok", c.review === "pending" ? "на проверке" : "проверено");
+      var hasDiff = !!(c.before && c.before.length);
+      var docs = (c.docs && c.docs.length ? c.docs : (c.url ? [{title: "Открыть документ", url: c.url}] : []));
+      h += '<li><div class="phw-date">' + fmtDate(evDate(c)) + "</div><div>";
+      h += '<div class="phw-tags">' + kindChip(c.kind, c.kind_label) + tags + "</div>";
+      h += '<div class="phw-ev-title">' + esc(c.title) + "</div>";
+      if (c.summary) h += '<div class="phw-ev-sum">' + esc(c.summary) + "</div>";
+      h += docLinks(docs.slice(0, 4));
+      h += '<div class="phw-ev-foot">';
+      if (c.published) h += "<span>Документ опубликован: " + fmtDate(c.published) + "</span>";
+      if (c.detected_at) h += "<span>Обнаружено: " + fmtTime(c.detected_at) + "</span>";
+      if (hasDiff) h += '<button class="phw-diffbtn" data-act="diff" data-v="' + esc(c.id) + '">' +
+                        (S.open[c.id] ? "Скрыть" : "Было → стало") + "</button>";
+      h += '<span title="Номер записи для отметок аналитика">№ ' + esc(c.id) + "</span></div>";
+      if (hasDiff && S.open[c.id]) {
+        h += '<div class="phw-diff"><div class="was"><b>Было</b>' + lines(c.before, "нет записи") +
+             '</div><div class="now"><b>Стало</b>' + lines(c.after, "запись удалена") + "</div></div>";
+      }
+      h += "</div></li>";
+    });
+    return h + "</ul></section>";
+  }
+  function lines(arr, empty) {
+    if (!arr || !arr.length) return "<p>" + esc(empty) + "</p>";
+    return arr.map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("");
+  }
+
+  function sourcesBlock(d) {
+    var h = '<section class="phw-sec"><details><summary>Проверка источников (' + (d.sources || []).length + ")</summary><ul class=\"phw-src\">";
+    (d.sources || []).forEach(function (s) {
+      var st;
+      if (!s.last_try) st = "ещё не проверялся";
+      else if (s.ok) st = "проверен " + fmtTime(s.last_ok);
+      else st = '<span class="bad">недоступен: ' + esc(s.error || "ошибка") + "</span>" +
+                (s.last_ok ? " · последняя успешная проверка " + fmtTime(s.last_ok) : "");
+      h += "<li>" + link(s.url, s.name) + "<br>" + st + "</li>";
+    });
+    h += "</ul></details>";
+    h += '<details><summary>Как пользоваться блоком</summary><div class="phw-help">' + HELP + "</div></details></section>";
+    return h;
+  }
+
+  var HELP = [
+    ["Главное сейчас", "Самые важные действующие ограничения по всем рынкам — коротко, по одной строке. Рядом с каждой строкой — ссылка на документ, который её подтверждает.",
+     "за минуту видно, где поставки сейчас затруднены и какие условия учесть в первую очередь."],
+    ["Выбор рынка и продукта", "Кнопки рынков и продуктов. Цветная точка показывает статус направления: зелёная — ввоз возможен при выполнении требований, жёлтая — есть ограничения по регионам, красная — ввоз ограничен.",
+     "можно сразу открыть нужную поставку и не искать условия на разных сайтах."],
+    ["Что действует", "Краткая сводка требований для выбранной поставки: фитосанитарный сертификат, дополнительные декларации, обработка, ветеринарные и торговые ограничения. Метка у строки показывает вид требования.",
+     "готовый список того, что проверить в документах на партию до отгрузки."],
+    ["Планируемые изменения", "Проекты мер, о которых страна уже объявила, со сроком приёма замечаний. Проект ещё не действует, но может изменить условия поставок.",
+     "есть время подготовиться к новым требованиям и учесть их в контрактах."],
+    ["Новое — на проверке у аналитика", "Документы и уведомления, которые программа нашла сама при последних проверках. В сводку они попадают после проверки аналитиком.",
+     "о новом документе можно узнать в день публикации, не дожидаясь обновления сводки."],
+    ["Все документы", "Полный список первоисточников по выбранной поставке: требования стран, сертификаты, решения ЕАЭС, разделы Россельхознадзора и IPPC. Пометка «изменён» появляется, если документ по той же ссылке заменили.",
+     "официальные тексты собраны в одном месте — их можно сразу открыть и приложить к переписке."],
+    ["Что изменилось", "Лента изменений по всем рынкам: дата публикации, суть и ссылка. Кнопки «7 дней» и «30 дней» оставляют только свежие записи, «Было → стало» показывает, что именно поменялось.",
+     "легко отследить, что нового появилось с прошлого раза."],
+    ["Проверка источников", "Время последней проверки каждого сайта. Если сайт ведомства временно недоступен, указано время последней успешной проверки.",
+     "видно, насколько свежие сведения на экране."]
+  ].map(function (x) {
+    return '<p class="n">' + esc(x[0]) + "</p><p>" + esc(x[1]) + "</p><p><u>Практическая польза:</u> " + esc(x[2]) + "</p>";
+  }).join("");
+
+  // ------------------------------------------------------------------ сборка и события
+  function render() {
+    var d = S.data;
+    if (!d || !d.directions) { root.innerHTML = '<div class="phw-boot">Данные недоступны. Попробуйте обновить страницу позже.</div>'; return; }
+    if (!dirOf(S.market, S.product)) { S.market = d.directions[0].market; S.product = d.directions[0].product; }
+    root.innerHTML = head(d) + highlights(d) + picker(d) + feed(d) + sourcesBlock(d);
+  }
+
+  root.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-act]") : null;
+    if (!b || !root.contains(b)) return;
+    var act = b.getAttribute("data-act"), v = b.getAttribute("data-v");
+    if (act === "market") { S.market = v; if (!dirOf(v, S.product)) S.product = S.data.products[0].id; }
+    else if (act === "product") S.product = v;
+    else if (act === "period") S.period = v;
+    else if (act === "scope") S.scope = v;
+    else if (act === "diff") S.open[v] = !S.open[v];
+    try { window.localStorage.setItem("phyto-widget-pick", JSON.stringify({m: S.market, p: S.product})); } catch (err) {}
+    var openDetails = [].map.call(root.querySelectorAll("details"), function (x) { return x.open; });
+    render();
+    [].forEach.call(root.querySelectorAll("details"), function (x, i) { if (openDetails[i]) x.open = true; });
+  });
+
+  function load() {
+    if (!DATA_URL || DATA_URL.indexOf("__") === 0) { useFallback(); return; }
+    var u = DATA_URL + (DATA_URL.indexOf("?") < 0 ? "?" : "&") + "t=" + Math.floor(Date.now() / 60000);
+    fetch(u, {cache: "no-store"}).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (j) {
+      if (!j || !j.directions) throw new Error("bad data");
+      var changed = !S.data || S.offline || j.generated_at !== S.data.generated_at;
+      S.data = j; S.offline = false; S.loadedAt = Date.now();
+      if (changed) keepOpenRender();
+    }).catch(function () { if (!S.data || S.offline) useFallback(); });
+  }
+  function useFallback() {
+    if (S.data && !S.offline) return;
+    if (!FALLBACK) {
+      root.innerHTML = '<div class="phw-boot">Данные сейчас не загрузились. Блок повторит попытку через несколько минут.</div>';
+      return;
+    }
+    S.data = FALLBACK; S.offline = !!(DATA_URL && DATA_URL.indexOf("__") !== 0);
+    keepOpenRender();
+  }
+  function keepOpenRender() {
+    var openDetails = [].map.call(root.querySelectorAll("details"), function (x) { return x.open; });
+    render();
+    [].forEach.call(root.querySelectorAll("details"), function (x, i) { if (openDetails[i]) x.open = true; });
+  }
+
+  load();
+  setInterval(load, REFRESH_MINUTES * 60000);
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden && (!S.loadedAt || Date.now() - S.loadedAt > 60000)) load();
+  });
+})();
+</script>
