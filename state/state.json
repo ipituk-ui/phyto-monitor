@@ -3,7 +3,53 @@
  "sources": {
   "eping-morocco": {
    "seen": [
+    "70663",
+    "70664",
+    "70935",
+    "72676",
+    "73192",
+    "73393",
+    "73408",
+    "73410",
+    "73411",
+    "73412",
+    "73803",
+    "73804",
+    "73808",
+    "73809",
+    "74245",
+    "74246",
+    "74554",
+    "75092",
+    "75407",
+    "77112",
+    "78254",
+    "78894",
+    "78897",
+    "79652",
+    "79717",
+    "80657",
+    "80658",
+    "80661",
+    "81071",
+    "81097",
+    "81219",
+    "81327",
+    "81954",
+    "81957",
+    "82040",
+    "83670",
+    "84159",
+    "84540",
     "84549",
+    "84702",
+    "84788",
+    "84792",
+    "84793",
+    "85370",
+    "85863",
+    "85956",
+    "85957",
     "86713",
     "86779",
     "86855",
@@ -52,7 +98,11 @@
     "119013",
     "121028",
     "121242",
-    "121634"
+    "121634",
+    "121777",
+    "121778",
+    "121779",
+    "121780"
    ],
    "initialized": true
   },
@@ -502,6 +552,292 @@
   }
  },
  "events": [
+  {
+   "id": "eping:84792",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2023-04-24",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "planned",
+   "kind_label": "Проект меры",
+   "title": "Марокко: проект меры — уведомление ВТО G/SPS/N/MAR/96",
+   "summary": "«Projet d'arrêté du ministre de l'agriculture, de la pêche maritime, du développement rural et des eaux et forêts portant homologation du règlement technique relatif à la production, au contrôle, au conditionnement et à la certification des plants d'arganier (Draft Order of the Minister for Agriculture, Marine Fisheries, Rural Development, Water Resources and Forestry approving the technical regula». Товары: Argan seedlings. Замечания принимаются до 23.06.2023. Вступление в силу: не определена",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR96.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/96"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2023/SPS/MAR/23_9022_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/96",
+   "deadline": "2023-06-23",
+   "entry_into_force": "To be determined"
+  },
+  {
+   "id": "eping:84793",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2023-04-23",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "planned",
+   "kind_label": "Проект меры",
+   "title": "Марокко: проект меры — уведомление ВТО G/SPS/N/MAR/95",
+   "summary": "«Projet d'arrêté du ministre de l'agriculture, de la pêche maritime, du développement rural et des eaux et forêts portant homologation du règlement technique relatif à la production, au contrôle, au conditionnement et à la certification des plants de caroubier (Draft Order of the Minister for Agriculture, Marine Fisheries, Rural Development, Water Resources and Forestry approving the technical regu». Товары: Carob seedlings. Замечания принимаются до 23.06.2023. Вступление в силу: не определена",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR95.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/95"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2023/SPS/MAR/23_9021_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/95",
+   "deadline": "2023-06-23",
+   "entry_into_force": "To be determined"
+  },
+  {
+   "id": "eping:84159",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2023-03-13",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "amendment",
+   "kind_label": "Дополнение к уведомлению",
+   "title": "Марокко: дополнение к уведомлению — уведомление ВТО G/SPS/N/MAR/67/Add.2",
+   "summary": "«Phytosanitary measures to prevent the introduction and spread of Xylella fastidiosa in the Kingdom of Morocco The Xylella fastidiosa bacteria is a quarantine pest capable of infecting more than 664 plant species, including fruit species such as olive trees, vines, citrus and almond trees, as well as aromatic, ornamental, forest and wild species. This bacteria can also be transmitted by both infest». Товары: All plant material that is a host to Xylella fastidiosa, excluding plant products intended for human or animal consumption and seeds",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR67A2.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/67/Add.2"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2023/SPS/MAR/23_1872_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/67/Add.2",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:81219",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2022-11-02",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "planned",
+   "kind_label": "Проект меры",
+   "title": "Марокко: проект меры — уведомление ВТО G/SPS/N/MAR/91",
+   "summary": "«Projet de décret pris pour l'application des dispositions de la loi n° 34-18 relative aux produits phytopharmaceutiques (Draft decree implementing the provisions of Law No. 34-18 on plant protection products)». Товары: Plant protection products. Замечания принимаются до 01.01.2023. Вступление в силу: сразу",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR91.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/91"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2022/SPS/MAR/22_7386_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/91",
+   "deadline": "2023-01-01",
+   "entry_into_force": "Immediately after publication in the Official Journal of Morocco. NB: Upon the date of entry into force of the notified decree, the active substances, safeners and synergists used in plant protection products and adjuvants that have been approved or authorized for sale under Law No. 42-95 on the control and organization of trade in pesticides for agricultural use, as amended and supplemented, shall be included on a provisional list kept by ONSSA for a period not exceeding 10 years. Applications for approval are to be submitted for the above-mentioned active substances, safeners and synergists, in accordance with the provisions of the notified decree, according to a timetable established and made available to the public by ONSSA."
+  },
+  {
+   "id": "eping:78894",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2022-06-10",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "wheat"
+   ],
+   "kind": "planned",
+   "kind_label": "Проект меры",
+   "title": "Марокко: проект меры — уведомление ВТО G/SPS/N/MAR/85",
+   "summary": "«Projet de décret fixant les modalités de surveillance et de contrôle phytosanitaires des végétaux, produits végétaux et autres objets (Draft Decree establishing phytosanitary surveillance and control measures for plants, plant products and other items)». Товары: Plants, plant products and other items covered by Law No. 76-17 on plant protection (supports, packaging, containers, means of transport and any other item or material, including agricultural material, capable of harbouring or spreading pests).. Замечания принимаются до 09.08.2022. Вступление в силу: не определена",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR85.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/85"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2022/SPS/MAR/22_4017_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/85",
+   "deadline": "2022-08-09",
+   "entry_into_force": "To be determined"
+  },
+  {
+   "id": "eping:73412",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2021-10-07",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "adopted",
+   "kind_label": "Мера принята",
+   "title": "Марокко: мера принята — уведомление ВТО G/SPS/N/MAR/47/Add.1",
+   "summary": "«Draft Law No. 41-15 on plant protection». Товары: Plants, plant products, and products of plant origin.",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR47A1.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/47/Add.1"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2021/SPS/MAR/21_6440_00_x.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/47/Add.1",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:73410",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2021-10-07",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "amendment",
+   "kind_label": "Дополнение к уведомлению",
+   "title": "Марокко: дополнение к уведомлению — уведомление ВТО G/SPS/N/MAR/67/Add.1",
+   "summary": "«Decision of the Director-General of ONSSA regarding phytosanitary measures to prevent the introduction and spread of Xylella fastidiosa in the Kingdom of Morocco». Товары: All plant material that is a host to Xylella fastidiosa, excluding plant products intended for human or animal consumption and seeds. Замечания принимаются до 06.12.2021",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR67A1.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/67/Add.1"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2021/SPS/MAR/21_6438_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/67/Add.1",
+   "deadline": "2021-12-06",
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:73411",
+   "type": "eping",
+   "detected_at": "2026-12-02T13:47:16Z",
+   "published": "2021-10-07",
+   "markets": [
+    "MA"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "amendment",
+   "kind_label": "Дополнение к уведомлению",
+   "title": "Марокко: дополнение к уведомлению — уведомление ВТО G/SPS/N/MAR/72/Add.1",
+   "summary": "«Draft Decision of the Director-General of ONSSA on the phytosanitary measures governing the importation into the Kingdom of Morocco of plant seeds». Товары: Seeds of the plant species indicated in the notification table. Замечания принимаются до 06.12.2021",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NMAR72A1.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/MAR/72/Add.1"
+    },
+    {
+     "title": "Текст проекта/меры, файл 1",
+     "url": "https://members.wto.org/crnattachments/2021/SPS/MAR/21_6439_00_f.pdf"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-morocco",
+   "source_name": "ВТО ePing: уведомления Марокко (меры СФС)",
+   "symbol": "G/SPS/N/MAR/72/Add.1",
+   "deadline": "2021-12-06",
+   "entry_into_force": null
+  },
   {
    "id": "eping:121028",
    "type": "eping",
