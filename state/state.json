@@ -283,7 +283,8 @@
     "https://fsvps.gov.ru/news/rosselhoznadzor-vyjavil-karantinnyj-dlja-rf-obekt-v-partii-svezhih-nektarinov-postupivshih-iz-irana/",
     "https://fsvps.gov.ru/news/v-astrahanskom-morskom-portu-pod-kontrolem-upravlenija-rosselhoznadzora-jeksportirovano-bolee-4-2-tys-tonn-zerna/",
     "https://fsvps.gov.ru/news/rossija-i-iran-vzaimno-rasshirili-spiski-kompanij-dlja-postavok-zhivotnovodcheskoj-produkcii/",
-    "https://fsvps.gov.ru/news/rossija-i-iran-prodolzhajut-razvivat-torgovlju-zernovoj-i-plodoovoshhnoj-produkciej/"
+    "https://fsvps.gov.ru/news/rossija-i-iran-prodolzhajut-razvivat-torgovlju-zernovoj-i-plodoovoshhnoj-produkciej/",
+    "https://fsvps.gov.ru/news/sergej-dankvert-i-maryam-dzhalili-mogadam-obsudili-rasshirenie-sotrudnichestva-v-oblasti-veterinarnogo-i-fitosanitarnogo-nadzora-rossii-i-irana/"
    ]
   },
   "fsvps-morocco-grain": {
@@ -552,6 +553,33 @@
   }
  },
  "events": [
+  {
+   "id": "news:fsvps-iran-news:b7ec4286b974",
+   "type": "news",
+   "detected_at": "2026-12-04T08:59:26Z",
+   "published": null,
+   "markets": [
+    "IR"
+   ],
+   "products": [
+    "wheat",
+    "barley",
+    "corn"
+   ],
+   "kind": "news",
+   "kind_label": "Новость ведомства",
+   "title": "Сергей Данкверт и Марьям Джалили Могадам обсудили расширение сотрудничества в области ветеринарного и фитосанитарного надзора России и Ирана",
+   "summary": "Источник: Россельхознадзор: новости по Ирану",
+   "url": "https://fsvps.gov.ru/news/sergej-dankvert-i-maryam-dzhalili-mogadam-obsudili-rasshirenie-sotrudnichestva-v-oblasti-veterinarnogo-i-fitosanitarnogo-nadzora-rossii-i-irana/",
+   "docs": [],
+   "before": [],
+   "after": [],
+   "source": "fsvps-iran-news",
+   "source_name": "Россельхознадзор: новости по Ирану",
+   "symbol": null,
+   "deadline": null,
+   "entry_into_force": null
+  },
   {
    "id": "eping:84792",
    "type": "eping",
