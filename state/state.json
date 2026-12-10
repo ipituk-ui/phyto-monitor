@@ -108,9 +108,56 @@
   },
   "eping-kazakhstan": {
    "seen": [
+    "87557",
+    "87570",
+    "87578",
+    "88480",
+    "88994",
+    "88995",
+    "88996",
+    "88997",
+    "88998",
+    "89007",
+    "89806",
+    "89807",
+    "89808",
+    "89809",
+    "89810",
+    "90105",
+    "90106",
+    "90107",
+    "90108",
+    "90127",
+    "90129",
+    "90947",
+    "90948",
+    "90949",
+    "90950",
+    "90951",
+    "90952",
+    "90953",
+    "91737",
+    "91738",
+    "91817",
+    "91941",
+    "93888",
+    "96305",
+    "96306",
+    "96307",
+    "96308",
+    "96310",
+    "96311",
+    "96312",
+    "96314",
+    "96315",
+    "96316",
     "97050",
     "97051",
     "97052",
+    "97053",
+    "97054",
+    "97055",
+    "97056",
     "97306",
     "97307",
     "98923",
@@ -157,7 +204,10 @@
     "113611",
     "113612",
     "113955",
-    "113977"
+    "113977",
+    "122069",
+    "122070",
+    "122072"
    ],
    "initialized": true
   },
@@ -556,6 +606,294 @@
   }
  },
  "events": [
+  {
+   "id": "eping:96308",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-11-11",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/155/Add.2",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of Kazakhstan on lifting the temporary restrictions on import and transit to/through Kazakhstan from 22 May 2024, introduced due to African swine fever, from territories of the Russian Federation free of African swine fever (Republic of Buryatia, Republic of Dagestan, Kabardino‑Balkarian Republic, Karach». Товары: Live pig and boar semen, pork meat, leather, horn and intestinal raw materials, bristles, hunting trophies, feed and feed additives, used equipment for transporting pigs",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ155A2.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/155/Add.2"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/155/Add.2",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:96311",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-11-11",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/155/Add.3",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of Kazakhstan on lifting from 17 July 2024 the temporary restrictions on import and transit to/through Kazakhstan from the territory of the Tambov Region of the Russian Federation of live pigs and boar semen, pork meat, including from wild boars and its processed products that have not undergone heat tre». Товары: Live pig and boar semen, pork meat, leather, horn and intestinal raw materials, bristles, hunting trophies, feed and feed additives, used equipment for transporting pigs",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ155A3.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/155/Add.3"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/155/Add.3",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:96312",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-11-11",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/155/Add.4",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of Kazakhstan on lifting from 7 June 2024 the temporary restrictions on import and transit to/through Kazakhstan from the territory of the Altai Republic, the Nenets Autonomous Okrug, the Republic of Adygea, the Republic of Ingushetia, the Chechen Republic, the Republic of Kalmykia and the Zabaykalsky Kr». Товары: Live pig and boar semen, pork meat, leather, horn and intestinal raw materials, bristles, hunting trophies, feed and feed additives, used equipment for transporting pigs",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ155A4.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/155/Add.4"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/155/Add.4",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:91941",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-04-22",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/159/Add.1",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of Kazakhstan on lifting the temporary restriction on the importation into the territory of Kazakhstan from the Vologda region, Komi Republic, Bashkortostan of the Russian Federation of live poultry and hatching eggs, down and feathers, poultry meat and all types of poultry products that have not undergo». Товары: Live poultry and hatching eggs, down and feathers, poultry meat and all types of poultry products, feed and feed additives for birds, hunting trophies, used equipment for keeping, slaughtering and butchering birds",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ159A1.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/159/Add.1"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/159/Add.1",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:91737",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-04-19",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/146/Add.1",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of Kazakhstan on lifting the temporary restriction on the importation into the territory of Kazakhstan from the Vologda region, Komi Republic, Bashkortostan of the Russian Federation of live poultry and hatching eggs, down and feathers, poultry meat and all types of poultry products that have not undergo». Товары: Live poultry and hatching eggs, down and feathers, poultry meat and all types of poultry products, feed and feed additives for birds, hunting trophies, used equipment for keeping, slaughtering and butchering birds",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ146A1.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/146/Add.1"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/146/Add.1",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:90948",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-02-20",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/155/Add.1",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of the Republic of Kazakhstan on lifting the temporary restriction on transit, introduced due to African swine fever, from the territory of the Russian Federation, with the exception of Volgograd, Astrakhan, Arkhangelsk, Belgorod, Voronezh regions, Trans-Baikal Territory, Kaluga, Pskov, Smolensk, Tambov,». Товары: Live pig and boar semen, pork meat, leather, horn and intestinal raw materials, bristles, hunting trophies, feed and feed additives, used equipment for transporting pigs",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ155A1.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/155/Add.1"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/155/Add.1",
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "eping:89809",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2024-01-05",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/159",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of the Republic of Kazakhstan on the introduction of temporary restrictions on the importation to the territory of Kazakhstan from the Komi Republic of the Russian Federation of live poultry and hatching eggs, down and feathers, poultry meat and all types of poultry products that have not undergone heat ». Товары: Live poultry and hatching eggs, down and feathers, poultry meat and all types of poultry products, feed and feed additives for birds, hunting trophies, used equipment for keeping, slaughtering and butchering birds. Вступление в силу: 24.11.2023",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ159.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/159"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/159",
+   "deadline": null,
+   "entry_into_force": "2023-11-24"
+  },
+  {
+   "id": "eping:89007",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2023-12-04",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/155",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of Kazakhstan on the introduction of temporary restrictions on the importation and transit to the territory of Kazakhstan from the Russian Federation of live pig and boar semen, pork meat, leather, horn and intestinal raw materials, bristles, hunting trophies, feed and feed additives, used equipment for ». Товары: Live pig and boar semen, pork meat, leather, horn and intestinal raw materials, bristles, hunting trophies, feed and feed additives, used equipment for transporting pigs. Вступление в силу: 29.09.2023",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ155.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/155"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/155",
+   "deadline": null,
+   "entry_into_force": "2023-09-29"
+  },
+  {
+   "id": "eping:87557",
+   "type": "eping",
+   "detected_at": "2026-12-10T05:38:43Z",
+   "published": "2023-09-12",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "barley",
+    "corn",
+    "wheat"
+   ],
+   "kind": "emergency",
+   "kind_label": "Срочная мера",
+   "title": "Казахстан: срочная мера — уведомление ВТО G/SPS/N/KAZ/142",
+   "summary": "«Letter of the Committee for Veterinary Control and Surveillance of the Ministry of Agriculture of the Republic of Kazakhstan on the introduction of temporary restrictions on the importation to the territory of Kazakhstan from the Astrakhan region of the Russian Federation of live sheep, goats and other animals, meat and meat products, milk and dairy products, raw materials and products, used equip». Товары: Live sheep, goats and other animals, meat and meat products, milk and dairy products, raw materials and products, used equipment, feed and feed additives for sheep and goats. Вступление в силу: 18.07.2023",
+   "url": "https://docs.wto.org/imrd/directdoc.asp?DDFDocuments/T/G/SPS/NKAZ142.DOCX",
+   "docs": [
+    {
+     "title": "Карточка уведомления в ePing",
+     "url": "https://eping.wto.org/en/Search?viewData=G/SPS/N/KAZ/142"
+    }
+   ],
+   "before": [],
+   "after": [],
+   "source": "eping-kazakhstan",
+   "source_name": "ВТО ePing: уведомления Казахстана (меры СФС)",
+   "symbol": "G/SPS/N/KAZ/142",
+   "deadline": null,
+   "entry_into_force": "2023-07-18"
+  },
   {
    "id": "doc:fsvps-kazakhstan-export:f69973477822",
    "type": "new_document",
