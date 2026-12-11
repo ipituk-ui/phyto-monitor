@@ -448,6 +448,7 @@
   "fsvps-kazakhstan-export": {
    "docs": {
     "https://fsvps.gov.ru/files/perechen-skladov-vremennogo-hranenija-i-tamozhennyh-skladov/": "СВХ и ТС",
+    "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-09-dekabrya-2026-goda-№-fs-sa-7-24048/": "Указание Россельхознадзора от 09 декабря 2026 года № ФС-СА-7/24048",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-08-dekabrya-2026-goda-№-fs-sa-7-23909/": "Указание Россельхознадзора от 08 декабря 2026 года № ФС-СА-7/23909",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-19-ijulja-2023-fs-jush-7-17744/": "Указание Россельхознадзора от 19 июля 2023 № ФС-ЮШ-7/17744",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-24-avgusta-2023-fs-jush-7-20939/": "Указание Россельхознадзора от 24 августа 2023 № ФС-ЮШ-7/20939",
@@ -527,7 +528,8 @@
     "https://www.gov.kz/org/agroindust/press/news/details/1296939?lang=ru",
     "https://www.gov.kz/org/agroindust/press/news/details/1295093?lang=ru",
     "https://www.gov.kz/org/agroindust/press/news/details/1294816?lang=ru",
-    "https://www.gov.kz/org/agroindust/press/news/details/1345431?lang=ru"
+    "https://www.gov.kz/org/agroindust/press/news/details/1345431?lang=ru",
+    "https://www.gov.kz/org/agroindust/press/news/details/1347613?lang=ru"
    ]
   },
   "kz-moa-trade-docs": {
@@ -610,6 +612,35 @@
   }
  },
  "events": [
+  {
+   "id": "doc:fsvps-kazakhstan-export:d466d660bfde",
+   "type": "new_document",
+   "detected_at": "2026-12-11T11:44:50Z",
+   "published": "2026-12-09",
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "wheat",
+    "barley",
+    "corn"
+   ],
+   "kind": "new_document",
+   "kind_label": "Новый документ",
+   "title": "Указание Россельхознадзора от 09 декабря 2026 года № ФС-СА-7/24048",
+   "summary": "Появился на странице «Россельхознадзор: Казахстан. Экспорт (ограничения и требования)»",
+   "url": "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-09-dekabrya-2026-goda-№-fs-sa-7-24048/",
+   "docs": [],
+   "before": [],
+   "after": [
+    "Указание Россельхознадзора от 09 декабря 2026 года № ФС-СА-7/24048"
+   ],
+   "source": "fsvps-kazakhstan-export",
+   "source_name": "Россельхознадзор: Казахстан. Экспорт (ограничения и требования)",
+   "symbol": null,
+   "deadline": null,
+   "entry_into_force": null
+  },
   {
    "id": "eping:96308",
    "type": "eping",
