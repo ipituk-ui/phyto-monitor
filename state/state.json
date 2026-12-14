@@ -508,11 +508,8 @@
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-29-sentjabrja-2023-fs-sa-7-23806/": "Указание Россельхознадзора от 29 сентября 2023 № ФС-СА-7/23806",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-25-avgusta-2023-fs-jush-7-21013/": "Указание Россельхознадзора от 25 августа 2023 № ФС-ЮШ-7/21013",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-22-avgusta-2023-fs-ks-7-20730/": "Указание Россельхознадзора от 22 августа 2023 № ФС-КС-7/20730",
-    "https://fsvps.gov.ru/files/prikaz-ministra-selskogo-hozjajstva-respubliki-kazahstan-ot-19-avgusta-278-o-nekotoryh-voprosah-vvoza-pshenicy-na-territoriju-respubliki-kazahstan/": "Приказ Министра сельского хозяйства Республики Казахстан от 19 августа № 278 «О некоторых вопросах ввоза пшеницы на территорию Республики Казахстан»",
-    "https://fsvps.gov.ru/fsvps-docs/ru/importExport/kazakhstan/files/fumigation_safflower.pdf": "О необходимости фумигации при ввозе сафлора из Российской Федерации в Республику Казахстан",
-    "https://fsvps.gov.ru/wp-content/uploads/2023/10/phyto_kazakhstan_new.pdf": "Обновленные фитосанитарные требования при импорте продукции растительного происхождения в Казахстан 2015 г.",
-    "https://fsvps.gov.ru/wp-content/uploads/2023/10/phyto_requirements.pdf": "О фитосанитарных требованиях Казахстана",
-    "https://fsvps.gov.ru/wp-content/uploads/2023/10/list_kz.pdf": "Перечень карантинных организмов в Казахстане",
+    "https://fsvps.gov.ru/files/karantinnye-fitosanitarnye-trebovanija-na-tamozhennoj-territorii-eajes/": "О фитосанитарных требованиях Казахстана",
+    "https://fsvps.gov.ru/files/edinyj-perechen-karantinnyh-obektov-eajes/": "Перечень карантинных организмов в Казахстане",
     "https://fsvps.gov.ru/files/informacziya-po-perechnyu-pticzevodcheskih-i-zernopererabatyvayushhih-predpriyatij-na-kotorye-razreshen-vvoz-rossijskoj-psheniczy-zheleznodorozhnym-transportom-v-respubliku-kazahstan/": "Информация по перечню птицеводческих и зерноперерабатывающих предприятий, на которые разрешен ввоз российской пшеницы железнодорожным транспортом в Республику Казахстан"
    }
   },
@@ -612,6 +609,118 @@
   }
  },
  "events": [
+  {
+   "id": "doc:fsvps-kazakhstan-export:184a434e5de5",
+   "type": "new_document",
+   "detected_at": "2026-12-14T16:18:39Z",
+   "published": null,
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "wheat",
+    "barley",
+    "corn"
+   ],
+   "kind": "new_document",
+   "kind_label": "Новый документ",
+   "title": "О фитосанитарных требованиях Казахстана",
+   "summary": "Появился на странице «Россельхознадзор: Казахстан. Экспорт (ограничения и требования)»",
+   "url": "https://fsvps.gov.ru/files/karantinnye-fitosanitarnye-trebovanija-na-tamozhennoj-territorii-eajes/",
+   "docs": [],
+   "before": [],
+   "after": [
+    "О фитосанитарных требованиях Казахстана"
+   ],
+   "source": "fsvps-kazakhstan-export",
+   "source_name": "Россельхознадзор: Казахстан. Экспорт (ограничения и требования)",
+   "symbol": null,
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "doc:fsvps-kazakhstan-export:96d57ad81364",
+   "type": "new_document",
+   "detected_at": "2026-12-14T16:18:39Z",
+   "published": null,
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "wheat",
+    "barley",
+    "corn"
+   ],
+   "kind": "new_document",
+   "kind_label": "Новый документ",
+   "title": "Перечень карантинных организмов в Казахстане",
+   "summary": "Появился на странице «Россельхознадзор: Казахстан. Экспорт (ограничения и требования)»",
+   "url": "https://fsvps.gov.ru/files/edinyj-perechen-karantinnyh-obektov-eajes/",
+   "docs": [],
+   "before": [],
+   "after": [
+    "Перечень карантинных организмов в Казахстане"
+   ],
+   "source": "fsvps-kazakhstan-export",
+   "source_name": "Россельхознадзор: Казахстан. Экспорт (ограничения и требования)",
+   "symbol": null,
+   "deadline": null,
+   "entry_into_force": null
+  },
+  {
+   "id": "removed:fsvps-kazakhstan-export:2210b0e8d04c",
+   "type": "document_removed",
+   "detected_at": "2026-12-14T16:18:39Z",
+   "published": null,
+   "markets": [
+    "KZ"
+   ],
+   "products": [
+    "wheat",
+    "barley",
+    "corn"
+   ],
+   "kind": "document_removed",
+   "kind_label": "Документ убран со страницы",
+   "title": "Со страницы «Россельхознадзор: Казахстан. Экспорт (ограничения и требования)» убраны документы: 5",
+   "summary": "Возможна отмена или замена документа. Нужна проверка.",
+   "url": "https://fsvps.gov.ru/importexport/kazahstan/export-67/",
+   "docs": [
+    {
+     "title": "Приказ Министра сельского хозяйства Республики Казахстан от 19 августа № 278 «О некоторых вопросах ввоза пшеницы на территорию Республики Казахстан»",
+     "url": "https://fsvps.gov.ru/files/prikaz-ministra-selskogo-hozjajstva-respubliki-kazahstan-ot-19-avgusta-278-o-nekotoryh-voprosah-vvoza-pshenicy-na-territoriju-respubliki-kazahstan/"
+    },
+    {
+     "title": "О необходимости фумигации при ввозе сафлора из Российской Федерации в Республику Казахстан",
+     "url": "https://fsvps.gov.ru/fsvps-docs/ru/importExport/kazakhstan/files/fumigation_safflower.pdf"
+    },
+    {
+     "title": "Обновленные фитосанитарные требования при импорте продукции растительного происхождения в Казахстан 2015 г.",
+     "url": "https://fsvps.gov.ru/wp-content/uploads/2023/10/phyto_kazakhstan_new.pdf"
+    },
+    {
+     "title": "О фитосанитарных требованиях Казахстана",
+     "url": "https://fsvps.gov.ru/wp-content/uploads/2023/10/phyto_requirements.pdf"
+    },
+    {
+     "title": "Перечень карантинных организмов в Казахстане",
+     "url": "https://fsvps.gov.ru/wp-content/uploads/2023/10/list_kz.pdf"
+    }
+   ],
+   "before": [
+    "Приказ Министра сельского хозяйства Республики Казахстан от 19 августа № 278 «О некоторых вопросах ввоза пшеницы на территорию Республики Казахстан»",
+    "О необходимости фумигации при ввозе сафлора из Российской Федерации в Республику Казахстан",
+    "Обновленные фитосанитарные требования при импорте продукции растительного происхождения в Казахстан 2015 г.",
+    "О фитосанитарных требованиях Казахстана",
+    "Перечень карантинных организмов в Казахстане"
+   ],
+   "after": [],
+   "source": "fsvps-kazakhstan-export",
+   "source_name": "Россельхознадзор: Казахстан. Экспорт (ограничения и требования)",
+   "symbol": null,
+   "deadline": null,
+   "entry_into_force": null
+  },
   {
    "id": "doc:fsvps-kazakhstan-export:d466d660bfde",
    "type": "new_document",
