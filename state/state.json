@@ -448,6 +448,9 @@
   "fsvps-kazakhstan-export": {
    "docs": {
     "https://fsvps.gov.ru/files/perechen-skladov-vremennogo-hranenija-i-tamozhennyh-skladov/": "СВХ и ТС",
+    "https://fsvps.gov.ru/files/karantinnye-fitosanitarnye-trebovanija-na-tamozhennoj-territorii-eajes/": "О фитосанитарных требованиях Казахстана",
+    "https://fsvps.gov.ru/files/edinyj-perechen-karantinnyh-obektov-eajes/": "Перечень карантинных организмов в Казахстане",
+    "https://fsvps.gov.ru/files/informacziya-po-perechnyu-pticzevodcheskih-i-zernopererabatyvayushhih-predpriyatij-na-kotorye-razreshen-vvoz-rossijskoj-psheniczy-zheleznodorozhnym-transportom-v-respubliku-kazahstan/": "Информация по перечню птицеводческих и зерноперерабатывающих предприятий, на которые разрешен ввоз российской пшеницы железнодорожным транспортом в Республику Казахстан",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-09-dekabrya-2026-goda-№-fs-sa-7-24048/": "Указание Россельхознадзора от 09 декабря 2026 года № ФС-СА-7/24048",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-08-dekabrya-2026-goda-№-fs-sa-7-23909/": "Указание Россельхознадзора от 08 декабря 2026 года № ФС-СА-7/23909",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-19-ijulja-2023-fs-jush-7-17744/": "Указание Россельхознадзора от 19 июля 2023 № ФС-ЮШ-7/17744",
@@ -507,10 +510,7 @@
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-29-sentjabrja-2023-fs-sa-7-23859/": "Указание Россельхознадзора от 29 сентября 2023 № ФС-СА-7/23859",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-29-sentjabrja-2023-fs-sa-7-23806/": "Указание Россельхознадзора от 29 сентября 2023 № ФС-СА-7/23806",
     "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-25-avgusta-2023-fs-jush-7-21013/": "Указание Россельхознадзора от 25 августа 2023 № ФС-ЮШ-7/21013",
-    "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-22-avgusta-2023-fs-ks-7-20730/": "Указание Россельхознадзора от 22 августа 2023 № ФС-КС-7/20730",
-    "https://fsvps.gov.ru/files/karantinnye-fitosanitarnye-trebovanija-na-tamozhennoj-territorii-eajes/": "О фитосанитарных требованиях Казахстана",
-    "https://fsvps.gov.ru/files/edinyj-perechen-karantinnyh-obektov-eajes/": "Перечень карантинных организмов в Казахстане",
-    "https://fsvps.gov.ru/files/informacziya-po-perechnyu-pticzevodcheskih-i-zernopererabatyvayushhih-predpriyatij-na-kotorye-razreshen-vvoz-rossijskoj-psheniczy-zheleznodorozhnym-transportom-v-respubliku-kazahstan/": "Информация по перечню птицеводческих и зерноперерабатывающих предприятий, на которые разрешен ввоз российской пшеницы железнодорожным транспортом в Республику Казахстан"
+    "https://fsvps.gov.ru/files/ukazanie-rosselhoznadzora-ot-22-avgusta-2023-fs-ks-7-20730/": "Указание Россельхознадзора от 22 августа 2023 № ФС-КС-7/20730"
    }
   },
   "kz-inspection-news": {
