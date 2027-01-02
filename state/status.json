@@ -1,122 +1,122 @@
 {
  "sources": {
   "eping-morocco": {
-   "last_try": "2027-01-02T00:34:22Z",
+   "last_try": "2027-01-02T06:59:36Z",
    "ok": true,
-   "last_ok": "2027-01-02T00:34:22Z",
+   "last_ok": "2027-01-02T06:59:36Z",
    "error": null,
    "note": "уведомлений получено: 50",
    "fails": 0
   },
   "eping-kazakhstan": {
-   "last_try": "2027-01-02T00:34:22Z",
+   "last_try": "2027-01-02T06:59:36Z",
    "ok": true,
-   "last_ok": "2027-01-02T00:34:22Z",
+   "last_ok": "2027-01-02T06:59:36Z",
    "error": null,
    "note": "уведомлений получено: 50",
    "fails": 0
   },
   "fsvps-iran-grain": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "документов на странице: 17",
-   "fails": 0
+   "fails": 1
   },
   "fsvps-iran-news": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "ссылок на новости: 0",
-   "fails": 0
+   "fails": 1
   },
   "fsvps-morocco-grain": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "документов на странице: 6",
-   "fails": 0
+   "fails": 1
   },
   "fsvps-morocco-certs": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "документов на странице: 0",
-   "fails": 0
+   "fails": 1
   },
   "fsvps-morocco-news": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "ссылок на новости: 0",
-   "fails": 0
+   "fails": 1
   },
   "fsvps-kazakhstan-export": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "документов на странице: 64",
-   "fails": 0
+   "fails": 1
   },
   "kz-inspection-news": {
-   "last_try": "2027-01-02T00:34:22Z",
+   "last_try": "2027-01-02T06:59:36Z",
    "ok": true,
-   "last_ok": "2027-01-02T00:34:22Z",
+   "last_ok": "2027-01-02T06:59:36Z",
    "error": null,
    "note": "ссылок на новости: 10",
    "fails": 0
   },
   "kz-moa-trade-docs": {
-   "last_try": "2027-01-02T00:34:22Z",
+   "last_try": "2027-01-02T06:59:36Z",
    "ok": true,
-   "last_ok": "2027-01-02T00:34:22Z",
+   "last_ok": "2027-01-02T06:59:36Z",
    "error": null,
    "note": "ссылок на новости: 3",
    "fails": 0
   },
   "eaeu-temporary": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "документов на странице: 1",
-   "fails": 0
+   "fails": 1
   },
   "eaeu-acts": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "документов на странице: 13",
-   "fails": 0
+   "fails": 1
   },
   "eaeu-ekft-file": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "URLError: <urlopen error timed out>",
    "note": "размер файла: 924098 байт",
-   "fails": 0
+   "fails": 1
   },
   "eaeu-list-file": {
-   "last_try": "2027-01-02T00:34:22Z",
+   "last_try": "2027-01-02T06:59:36Z",
    "ok": false,
-   "error": "HTTP 404",
-   "fails": 98
+   "error": "URLError: <urlopen error timed out>",
+   "fails": 99
   },
   "ippc-iran-rules": {
-   "last_try": "2027-01-02T00:34:22Z",
-   "ok": true,
+   "last_try": "2027-01-02T06:59:36Z",
+   "ok": false,
    "last_ok": "2027-01-02T00:34:22Z",
-   "error": null,
+   "error": "HTTP 502",
    "note": "документов на странице: 11",
-   "fails": 0
+   "fails": 1
   },
   "ippc-iran-pests": {
    "last_try": "2027-01-02T00:34:22Z",
@@ -159,5 +159,5 @@
    "fails": 0
   }
  },
- "last_run": "2027-01-02T00:34:22Z"
+ "last_run": "2027-01-02T06:59:36Z"
 }
